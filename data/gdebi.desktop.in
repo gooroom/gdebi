@@ -2,7 +2,7 @@
 _Name=GDebi Package Installer
 _GenericName=Package Installer
 _Comment=Install and view software packages
-Exec=gdebi-gtk %f
+Exec=/usr/bin/gooroom-gdebi %f
 Icon=package-x-generic
 Terminal=false
 Type=Application

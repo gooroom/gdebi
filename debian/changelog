@@ -1,3 +1,13 @@
+gdebi (0.9.5.8+grm5u2) gooroom-5.0-unstable; urgency=medium
+
+  [ Gooroom ]
+  * Apply Gooroom changes directly to source (native package format)
+  * Fix PEP 440 version validation for Python 3.13 / Trixie compatibility
+  * Add gooroom-gdebi pkexec wrapper for privileged installation
+  * Add Korean translation for polkit policy
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 20 Feb 2026 19:30:00 +0900
+
 gdebi (0.9.5.8+grm5u1) gooroom-5.0-unstable; urgency=medium
 
   [ Gooroom ]

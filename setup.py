@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import os
+import re as _re
 from setuptools import setup
 from glob import glob
 from re import compile
@@ -15,6 +16,8 @@ if os.path.exists(changelog):
     match = compile('.*\\((.*)\\).*').match(head)
     if match:
         version = match.group(1)
+        # Sanitize for PEP 440 (strip Debian-specific suffixes like +dev1~1.gbpXXX)
+        pep440_version = _re.sub(r'[+~].*', '', version)
         f=open('GDebi/Version.py', 'w')
         f.write('VERSION="%s"\n' % version)
         f.close()
@@ -25,10 +28,10 @@ for filepath in glob('po/mo/*/LC_MESSAGES/*.mo'):
     I18NFILES.append((targetpath, [filepath]))
 
 s = setup(name='gdebi',
-          version=version,
+          version=pep440_version,
           test_suite="tests",
           packages=['GDebi'],
-          scripts=['gdebi', 'gdebi-gtk'],
+          scripts=['gdebi', 'gdebi-gtk', 'gooroom-gdebi'],
           data_files=[('share/gdebi/',
                        ['data/gdebi.ui']),
                       ('share/applications',
