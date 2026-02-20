@@ -1,4 +1,4 @@
-gdebi (0.9.5.8+grm5u2) gooroom-5.0-unstable; urgency=medium
+gdebi (0.9.5.8+grm5~alpha1) gooroom-5.0-unstable; urgency=medium
 
   [ Gooroom ]
   * Apply Gooroom changes directly to source (native package format)

@@ -1,4 +1,5 @@
 usr/share/gdebi/gdebi-gtk
+usr/share/gdebi/gooroom-gdebi
 usr/share/gdebi/gdebi.ui
 usr/share/gdebi/gdebi.png
 usr/share/gdebi/GDebi/SimpleGtkbuilderApp.py
